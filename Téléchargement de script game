@@ -1,10 +1,3 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<title>Télécharger le jeu – Le Royaume Éternel</title>
-
-<style>
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -55,65 +48,4 @@ footer {
     background: #020617;
     font-size: 14px;
 }
-</style>
-</head>
 
-<body>
-
-<header>
-    <h1>⬇️ Télécharger le jeu</h1>
-    <p>Le Royaume Éternel – RPG narratif</p>
-</header>
-
-<section>
-
-<div class="card">
-    <h2>🎮 Comment jouer ?</h2>
-    <p>
-        Le Royaume Éternel est un <strong>jeu Python en console</strong>.
-        Il se joue directement dans l’application <strong>Mimo</strong>
-        ou dans un éditeur Python.
-    </p>
-</div>
-
-<div class="card">
-    <h2>📦 Télécharger le code</h2>
-    <p>
-        Clique sur le bouton ci-dessous pour récupérer le jeu :
-    </p>
-
-    <!-- Le lien pointera vers ton fichier Python -->
-    <a class="button" href="jeu.py" download>
-        Télécharger le jeu (Python)
-    </a>
-</div>
-
-<div class="card">
-    <h2>🛠️ Instructions</h2>
-    <ol>
-        <li>Télécharge le fichier <strong>jeu.py</strong></li>
-        <li>Ouvre l’application <strong>Mimo</strong></li>
-        <li>Choisis Python</li>
-        <li>Colle le code ou ouvre le fichier</li>
-        <li>Lance le jeu ▶️</li>
-    </ol>
-</div>
-
-<div class="card">
-    <h2>💾 Sauvegarde</h2>
-    <p>
-        Le jeu utilise un <strong>système de sauvegarde par code</strong>.
-        Note bien ton code de sauvegarde pour reprendre ta partie.
-    </p>
-</div>
-
-<a class="button" href="index.html">⬅️ Retour à l’accueil</a>
-
-</section>
-
-<footer>
-    <p>Le Royaume Éternel © 2025</p>
-</footer>
-
-</body>
-</html>
